@@ -13,6 +13,7 @@
 - **Backend & Protocols:** TypeScript, Node.js, NestJS, Express.js, Python (FastAPI), gRPC & Protobuf, REST / OpenAPI 3.0, Laravel
 - **Frontend & Mobile:** Next.js, React, Vue 3, Vite, Ionic Capacitor, Tailwind CSS
 - **Data & Infrastructure:** PostgreSQL (Neon), Prisma ORM, MySQL, Redis, Docker, AWS EC2, Linux, Nginx, K6, Prometheus, Grafana
+- **AI Agents & Tooling:** Antigravity (AGY), Hermes Agent, OpenClaw, Claude Code, OpenAI Codex CLI, 9Router, MCP
 
 ---
 
